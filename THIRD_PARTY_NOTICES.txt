@@ -1,0 +1,33 @@
+﻿TinyASR Transcriber — third-party notices and licenses
+======================================================
+
+1. tinyasr (speech recognition engine and models)
+   Author: dkaraush
+   Repository: https://github.com/dkaraush/tinyasr
+   License: GNU General Public License v3.0 or later (GPL-3.0-or-later)
+   Used as a static library (C API, include/tinyasr.h); sources are in third_party/tinyasr/.
+   The models (.tzf), silero_vad.onnx and tinypar.tpar are taken from the models/ folder of
+   the tinyasr repository and are distributed under the same GPL-3.0-or-later terms
+   (Silero VAD is MIT, see below).
+
+   The tinyasr models were trained primarily on the YODAS v3 dataset
+   (https://huggingface.co/datasets/espnet/yodas3, ESPnet, CC BY 3.0).
+   Source attribution is provided in the dataset card.
+   The Uzbek model was trained in collaboration with kotib.ai (https://kotib.ai/).
+
+2. Silero VAD v5/v6
+   Author: Silero Team
+   Repository: https://github.com/snakers4/silero-vad
+   License: MIT License
+   The file silero_vad.onnx is used for voice activity detection.
+
+3. tinypar (paragraph / line-break model)
+   Part of the tinyasr project, license GPL-3.0-or-later.
+   File tinypar.tpar (named tinypar_v5_q4g64.tpar in the tinyasr repository).
+
+4. TinyASR Transcriber (this application)
+   License: GNU General Public License v3.0 or later (GPL-3.0-or-later).
+   Full license text: LICENSE.txt.
+
+The full GPL-3.0 text is available in LICENSE.txt and at
+https://www.gnu.org/licenses/gpl-3.0.txt
