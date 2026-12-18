@@ -1,0 +1,21 @@
+# Build intermediates (compiler and Cargo output are never committed)
+/build/
+/third_party/tinyasr/target/
+*.o
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+*.exe
+
+# Release output: binaries, models and the release archive are published separately
+/dist/
+
+# Local / temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

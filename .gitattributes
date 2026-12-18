@@ -1,0 +1,21 @@
+* text=auto
+
+*.cpp text eol=lf
+*.h text eol=lf
+*.rs text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+*.ps1 text eol=crlf
+*.txt text eol=crlf
+
+*.png binary
+*.ico binary
+*.wav binary
+*.mp3 binary
+*.m4a binary
+*.flac binary
+*.zip binary
+*.exe binary
+*.tzf binary
+*.onnx binary
+*.tpar binary
